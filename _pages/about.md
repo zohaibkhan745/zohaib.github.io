@@ -65,6 +65,10 @@ I was ranked **13th nationally in Pakistan at ICPC Asia Regional 2025** and have
   * Architected and deployed a full-stack P2P textbook exchange platform serving **500+ GIKI students**, processing 200+ weekly transactions with zero downtime.
   * Built backend REST APIs with **FastAPI (Python)**, responsive frontend with **React + Vite**, containerized with Docker, and optimized PostgreSQL schema.
 
+* **STEM Educator (Internship)** <span style="float:right;">*May 2026 – Jul 2026*</span>
+  * Implemented a new platform feature successfully utilized by hundreds of students to improve their daily experience.
+  * Identified, diagnosed, and resolved critical bugs to maintain system stability and enhance overall performance.
+
 * **Flood Detection & Prediction System** *(Python, Scikit-Learn, Pandas)*
   * Trained Random Forest and Logistic Regression models on regional environmental data for flood-risk prediction; end-to-end ML pipeline with cross-validation.
 

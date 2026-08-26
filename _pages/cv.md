@@ -66,6 +66,10 @@ Engineering Experience & Projects
   * Built and deployed a full-stack P2P textbook exchange platform serving **500+ GIKI students**, processing **200+ weekly listing transactions** with zero downtime.
   * Architected backend REST APIs using **FastAPI (Python)**, built responsive frontend with **React + Vite**, containerized with Docker, and optimized PostgreSQL schema for high student load.
 
+* **STEM Educator** | *Internship* | *May 2026 – Jul 2026*
+  * Implemented a new platform feature successfully utilized by hundreds of students to improve their daily experience.
+  * Identified, diagnosed, and resolved critical bugs to maintain system stability and enhance overall performance.
+
 * **Flood Detection System** *(Python, Scikit-Learn, Pandas)*
   * Trained Random Forest and Logistic Regression models on regional environmental data for flood-risk prediction; end-to-end ML pipeline including preprocessing, feature engineering, and cross-validation.
 
