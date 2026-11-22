@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Zohaib Malik",
-    "label": "AI & NLP Research Assistant & Software Engineering Student",
+    "label": "Final-year Software Engineering Student & AI/NLP Researcher",
     "email": "zohaibkhann745@gmail.com",
     "phone": "+92-347-0294562",
     "website": "https://zohaibkhan745.github.io/zohaib.github.io",
-    "summary": "Final-year Software Engineering student at GIKI with hands-on research experience in low-resource NLP and LLM fine-tuning, including a supervised research project and a co-authored IEEE conference paper. Ranked 13th nationally at ICPC Asia Regional 2025. Proficient with PyTorch, QLoRA/LoRA fine-tuning, and empirical evaluation pipelines.",
+    "summary": "Final-year Software Engineering student at GIKI working on low-resource NLP and LLM fine-tuning (Pashto, QLoRA/LoRA), with deployed full-stack AI products. Ranked 4th nationally at ICPC Asia Regional 2025. Co-authored an ICET conference paper and working on survey research for LoRA marketplaces. Seeking graduate research opportunities in NLP and large language models.",
     "location": {
       "city": "Topi",
       "countryCode": "PK",
@@ -26,33 +26,53 @@
   },
   "work": [
     {
+      "company": "Faculty of Computer Science and Engineering, GIKI",
+      "position": "Survey Researcher (Supervisor: Dr. Muhammad Salman)",
+      "startDate": "2026-09",
+      "endDate": "Present",
+      "summary": "Writing a systematic survey on the trade-off between runtime adapter composability, verifiable provenance, and trustless on-chain royalty enforcement in LoRA marketplaces across five databases."
+    },
+    {
+      "company": "10Pearls",
+      "position": "Data Science Intern",
+      "startDate": "2026-08",
+      "endDate": "2026-08",
+      "summary": "Built AQI Predictor & Dashboard, a serverless ML pipeline (GitHub Actions, Hopsworks) forecasting Air Quality Index up to 72 hours ahead, with a FastAPI service and Streamlit dashboard using SHAP explainability."
+    },
+    {
       "company": "AI Research Lab, GIKI",
       "position": "AI Research Assistant (Supervised by Dr. Khurram Jadoon)",
       "startDate": "2026-06",
-      "endDate": "2026-07",
-      "summary": "Fine-tuned Qehwa LLM (Qwen2.5-7B) on ~74,966 Afghan Pashto instruction pairs using QLoRA, LoRA, Unsloth, and PyTorch. Co-authored an IEEE conference paper on Pashto LLM fine-tuning methodology."
+      "endDate": "2026-08",
+      "summary": "Curated Afghan Pashto corpora from six news sources and fine-tuned Qehwa LLM (Qwen2.5-7B) on ~74,966 instruction pairs using QLoRA, LoRA, Unsloth, and PyTorch. Co-authored an ICET conference paper on Pashto LLM fine-tuning methodology."
     },
     {
       "company": "STEM Educator (Internship)",
       "position": "STEM Educator Intern",
       "startDate": "2026-05",
-      "endDate": "2026-07",
-      "summary": "Implemented a new platform feature successfully utilized by hundreds of students to improve their daily experience. Identified, diagnosed, and resolved critical bugs to maintain system stability and enhance overall performance."
+      "endDate": "2026-08",
+      "summary": "Implemented a new platform feature successfully utilized by hundreds of students and resolved critical bugs to maintain system stability and enhance overall performance."
     },
     {
       "company": "The BookClub (GIKI Student Initiative)",
       "position": "Founder & Lead Software Engineer",
       "startDate": "2025-11",
       "endDate": "Present",
-      "summary": "Architected and deployed full-stack P2P textbook exchange platform serving 500+ GIKI students, processing 200+ weekly transactions with FastAPI, React + Vite, Docker, and PostgreSQL."
+      "summary": "Architected and deployed full-stack P2P textbook exchange platform serving 500+ GIKI students, processing transactions with FastAPI, React, and PostgreSQL."
     }
   ],
   "publications": [
     {
       "name": "Pashto LLM: Fine-Tuning Methodology and Experimental Results for Low-Resource Dialect Adaptation",
-      "publisher": "Submitted to IEEE Conference",
+      "publisher": "Submitted to ICET Conference",
       "releaseDate": "2026",
       "summary": "Describing the dataset curation, dialect-mixing mitigation, and QLoRA fine-tuning pipeline for Afghan Pashto LLM domain adaptation."
+    },
+    {
+      "name": "The Composability Trilemma: A Systematic and Critical Survey of Royalty and Provenance Smart Contracts for LoRA Marketplaces",
+      "publisher": "Manuscript in preparation",
+      "releaseDate": "2026",
+      "summary": "Systematic survey on runtime adapter composability, verifiable provenance, and trustless on-chain royalty enforcement in LoRA marketplaces."
     }
   ],
   "education": [
@@ -64,34 +84,78 @@
       "endDate": "2027-06",
       "gpa": "3.34/4.00",
       "courses": [
-        "Artificial Intelligence",
+        "Introduction to Artificial Intelligence",
         "Data Structures & Algorithms",
-        "Database Systems",
-        "OOP",
-        "Web Engineering",
-        "DevOps",
-        "Software Requirement Engineering",
-        "Computer Networks"
+        "Design & Analysis of Algorithms",
+        "Database Management Systems",
+        "Probability & Statistics"
       ]
     }
   ],
   "skills": [
     {
       "name": "ML & Research",
-      "keywords": ["PyTorch", "QLoRA", "LoRA", "Unsloth", "Scikit-Learn", "Fine-Tuning", "SFT Pipelines", "Empirical Evaluation", "Transformers"]
+      "keywords": [
+        "PyTorch",
+        "QLoRA",
+        "LoRA",
+        "Unsloth",
+        "Scikit-Learn",
+        "SHAP",
+        "Fine-Tuning & SFT Pipelines",
+        "Transformers",
+        "HuggingFace",
+        "RAG",
+        "LangGraph",
+        "Knowledge Graphs",
+        "OpenAI API",
+        "Claude API",
+        "Gemini API"
+      ]
     },
     {
-      "name": "Languages & Frameworks",
-      "keywords": ["Python", "C/C++", "JavaScript", "SQL", "HTML/CSS", "FastAPI", "React", "Angular", "Node.js", "Django"]
+      "name": "Programming Languages",
+      "keywords": [
+        "Python",
+        "C/C++",
+        "JavaScript/TypeScript",
+        "SQL",
+        "HTML",
+        "CSS"
+      ]
     },
     {
-      "name": "Tools & Infrastructure",
-      "keywords": ["Git", "GitHub", "Docker", "Linux", "PostgreSQL", "MongoDB", "VS Code", "Jira"]
+      "name": "Frameworks & Databases",
+      "keywords": [
+        "FastAPI",
+        "NestJS",
+        "React",
+        "Next.js",
+        "Node.js",
+        "Prisma",
+        "REST APIs",
+        "GraphQL",
+        "PostgreSQL",
+        "MongoDB",
+        "SQLite",
+        "Qdrant",
+        "Docker"
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "keywords": [
+        "Hopsworks",
+        "Streamlit",
+        "GitHub Actions",
+        "Langfuse",
+        "MCP (Model Context Protocol)"
+      ]
     }
   ],
   "awards": [
     {
-      "title": "ICPC Asia Regional 2025 (Ranked 13th in Pakistan)",
+      "title": "ICPC Asia Regional 2025 (Ranked 4th in Pakistan)",
       "date": "2025",
       "awarder": "ICPC",
       "summary": "Solved complex algorithmic problems under strict time constraints in premier national competitive programming contest."
@@ -100,17 +164,27 @@
       "title": "GIKI Merit Scholarship (2023–Present)",
       "date": "2023",
       "awarder": "GIKI",
-      "summary": "Fully funded scholarship (PKR 4M+) awarded on entrance merit."
+      "summary": "Fully funded scholarship (PKR 4M+) awarded on entrance merit and maintained through academic excellence."
     },
     {
-      "title": "Dean’s Honor List (Fall 2024)",
-      "date": "2024",
+      "title": "Dean’s Honor List (Fall 2024, Spring 2026)",
+      "date": "2026",
       "awarder": "GIKI"
     },
     {
-      "title": "1st Place, Intra-Faculty Chess Competition",
+      "title": "1st Place, Intra-Faculty Chess Competition (2025)",
       "date": "2025",
       "awarder": "GIKI"
+    },
+    {
+      "title": "ML Summer School 2026 — Cohere Labs",
+      "date": "2026",
+      "awarder": "Cohere Labs"
+    },
+    {
+      "title": "Google DeepMind: AI Research Foundation",
+      "date": "2026",
+      "awarder": "Google DeepMind"
     }
   ]
 }
