@@ -5,7 +5,7 @@
     "email": "zohaibkhann745@gmail.com",
     "phone": "+92-347-0294562",
     "website": "https://zohaibkhan745.github.io/zohaib.github.io",
-    "summary": "Final-year Software Engineering student at GIKI working on low-resource NLP and LLM fine-tuning (Pashto, QLoRA/LoRA), with deployed full-stack AI products. Ranked 4th nationally at ICPC Asia Regional 2025. Co-authored an ICET conference paper and working on survey research for LoRA marketplaces. Seeking graduate research opportunities in NLP and large language models.",
+    "summary": "Final-year Software Engineering student at GIKI working on low-resource NLP and LLM fine-tuning (NoorGPT, Pashto, QLoRA/LoRA), with deployed full-stack AI products. Ranked 4th nationally at ICPC Asia Regional 2025. Conducting systematic review research on LoRA adapter marketplaces under Dr. Muhammad Salman and dual-dialect Pashto modeling under Dr. Khurram Khan Jadoon. Seeking graduate research opportunities in NLP and large language models.",
     "location": {
       "city": "Topi",
       "countryCode": "PK",
@@ -27,10 +27,10 @@
   "work": [
     {
       "company": "Faculty of Computer Science and Engineering, GIKI",
-      "position": "Survey Researcher (Supervisor: Dr. Muhammad Salman)",
+      "position": "Researcher (Supervisor: Dr. Muhammad Salman)",
       "startDate": "2026-09",
       "endDate": "Present",
-      "summary": "Writing a systematic survey on the trade-off between runtime adapter composability, verifiable provenance, and trustless on-chain royalty enforcement in LoRA marketplaces across five databases."
+      "summary": "Conducting a systematic review of LoRA adapter marketplaces (3,543 records screened, 204 eligible studies). Developed the composability trilemma framework connecting adapter composability, verifiable provenance, and enforceable royalties."
     },
     {
       "company": "10Pearls",
@@ -41,10 +41,17 @@
     },
     {
       "company": "AI Research Lab, GIKI",
-      "position": "AI Research Assistant (Supervised by Dr. Khurram Jadoon)",
+      "position": "Researcher – NoorGPT: Dual-Dialect Pashto Language Modelling (Supervisor: Dr. Khurram Khan Jadoon)",
       "startDate": "2026-06",
+      "endDate": "2026-09",
+      "summary": "Developed NoorGPT dual-dialect Pashto instruction-tuning framework (~75,000 pairs). Fine-tuned Gemma 2 9B Instruct with 4-bit QLoRA on single RTX 4090, achieving +14.5 pp Belebele accuracy and +29.0 points macro chrF++. Manuscript under submission."
+    },
+    {
+      "company": "GIKI",
+      "position": "Researcher – Personalized Adaptive Learning via LLMs (Supervisor: Dr. Khurram Jadoon)",
+      "startDate": "2026-07",
       "endDate": "2026-08",
-      "summary": "Curated Afghan Pashto corpora from six news sources and fine-tuned Qehwa LLM (Qwen2.5-7B) on ~74,966 instruction pairs using QLoRA, LoRA, Unsloth, and PyTorch. Co-authored an ICET conference paper on Pashto LLM fine-tuning methodology."
+      "summary": "Fine-tuned Meta-Llama-3-8B Instruct with attention-focused LoRA for math tutoring; built SymPy evaluation benchmark and adaptive tutoring web app (React/TypeScript, FastAPI, Gemini API)."
     },
     {
       "company": "STEM Educator (Internship)",
@@ -63,16 +70,16 @@
   ],
   "publications": [
     {
-      "name": "Pashto LLM: Fine-Tuning Methodology and Experimental Results for Low-Resource Dialect Adaptation",
-      "publisher": "Submitted to ICET Conference",
+      "name": "NoorGPT: Dual-Dialect Pashto Language Modelling",
+      "publisher": "Manuscript under submission",
       "releaseDate": "2026",
-      "summary": "Describing the dataset curation, dialect-mixing mitigation, and QLoRA fine-tuning pipeline for Afghan Pashto LLM domain adaptation."
+      "summary": "Dual-dialect instruction-tuning framework for Afghan and Peshawari Pashto using Gemma 2 9B Instruct, evaluated on Belebele and chrF++ benchmarks."
     },
     {
-      "name": "The Composability Trilemma: A Systematic and Critical Survey of Royalty and Provenance Smart Contracts for LoRA Marketplaces",
+      "name": "The Composability Trilemma: A Systematic Review of LoRA Adapter Markets",
       "publisher": "Manuscript in preparation",
       "releaseDate": "2026",
-      "summary": "Systematic survey on runtime adapter composability, verifiable provenance, and trustless on-chain royalty enforcement in LoRA marketplaces."
+      "summary": "Systematic review examining adapter composability, verifiable provenance, contribution valuation, and blockchain-based royalty enforcement."
     }
   ],
   "education": [
