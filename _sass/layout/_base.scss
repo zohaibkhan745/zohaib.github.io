@@ -351,17 +351,93 @@ b, i, strong, em, blockquote, p, q, span, figure, img, h1, h2, header, input, a,
    PRINT STYLES
    ========================================================================== */
 
-/*
-   Hide the following elements on print
-   ========================================================================== */
-
-   @media print {
-    .masthead,
-    .toc,
-    .page__share,
-    .page__related,
-    .ads,
-    .page__footer {
-      display: none;
-    }
+@media print {
+  /* Hide non-printable web UI chrome */
+  .masthead,
+  .toc,
+  .page__share,
+  .page__related,
+  .ads,
+  .page__footer,
+  .sidebar,
+  .no-print,
+  .cv-actions,
+  #theme-toggle {
+    display: none !important;
   }
+
+  /* Full-width clean page layout */
+  html, body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.35 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  #main {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .archive {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+  }
+
+  .page__title {
+    font-size: 1.8rem !important;
+    margin-top: 0 !important;
+    margin-bottom: 0.8rem !important;
+    color: #111111 !important;
+    border-bottom: 2px solid #2b6cb0;
+    padding-bottom: 4px;
+  }
+
+  /* Headings layout and page-break rules */
+  h1, h2, h3, h4 {
+    color: #111111 !important;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  h2 {
+    font-size: 1.3rem !important;
+    margin-top: 1.2rem !important;
+    margin-bottom: 0.4rem !important;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 2px;
+  }
+
+  h3 {
+    font-size: 1.05rem !important;
+  }
+
+  /* Keep list items and sections together across page breaks */
+  li {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 0.35rem;
+  }
+
+  ul, ol {
+    margin-top: 0.3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    margin-top: 0.2rem;
+    margin-bottom: 0.4rem;
+    orphans: 3;
+    widows: 3;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}

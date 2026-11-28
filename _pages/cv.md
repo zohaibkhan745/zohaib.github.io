@@ -10,10 +10,14 @@ redirect_from:
 
 {% include base_path %}
 
-<div style="margin-bottom: 25px; background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 5px solid #2b6cb0;">
-  <h3 style="margin-top: 0;">Download Formal Research Resume</h3>
-  <p>You can view or download the complete PDF version of my Curriculum Vitae:</p>
-  <a href="/files/Zohaib_Malik_CV.pdf" target="_blank" class="btn btn--primary" style="font-weight: bold; padding: 8px 18px; text-decoration: none;">Download Zohaib_Malik_CV.pdf</a>
+<div class="cv-actions no-print" style="margin-bottom: 25px; display: flex; justify-content: space-between; align-items: center; background: var(--global-card-bg-color, #f8f9fa); padding: 14px 20px; border-radius: 8px; border-left: 5px solid #2b6cb0; flex-wrap: wrap; gap: 12px;">
+  <div>
+    <strong style="font-size: 1.05rem;">Curriculum Vitae</strong>
+    <p style="margin: 3px 0 0; font-size: 0.88rem; opacity: 0.85;">Always synchronized with latest research. Print or save directly as PDF:</p>
+  </div>
+  <button onclick="window.print()" class="btn btn--primary" style="font-weight: bold; padding: 9px 18px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 4px;">
+    <i class="fas fa-print" aria-hidden="true"></i> Print / Save as PDF
+  </button>
 </div>
 
 Education
